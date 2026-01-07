@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "u3UdLPA6t6s=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\ClinicaAPI.Services.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "libraryId": "Microsoft.EntityFrameworkCore"
+    }
+  ]
+}

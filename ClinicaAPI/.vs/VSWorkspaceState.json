@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ClinicaAPI",
+    "\\ClinicaAPI.DAL",
+    "\\ClinicaAPI.DAL\\Repository",
+    "\\ClinicaAPI.DAL\\Repository\\Implementations",
+    "\\ClinicaAPI.Model",
+    "\\ClinicaAPI.Model\\Enums",
+    "\\ClinicaAPI.Services",
+    "\\ClinicaAPI.Services\\Implementations",
+    "\\ClinicaAPI.Shared",
+    "\\ClinicaAPI\\Controllers"
+  ],
+  "SelectedNode": "\\ClinicaAPI.sln",
+  "PreviewInSolutionExplorer": false
+}

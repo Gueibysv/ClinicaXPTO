@@ -1,0 +1,757 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.services\\pedidoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|solutionrelative:clinicaapi.services\\pedidoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi\\clinicaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|solutionrelative:clinicaapi\\clinicaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.services\\clinicaapi.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|solutionrelative:clinicaapi.services\\clinicaapi.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\clinicaapi.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\clinicaapi.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.model\\utilizador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|solutionrelative:clinicaapi.model\\utilizador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dto\\utilizadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|solutionrelative:clinicaapi.dto\\utilizadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|solutionrelative:clinicaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|solutionrelative:clinicaapi.model\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.model\\pedidoatoclinico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|solutionrelative:clinicaapi.model\\pedidoatoclinico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.model\\subsistemasaude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|solutionrelative:clinicaapi.model\\subsistemasaude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.model\\atoclinico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|solutionrelative:clinicaapi.model\\atoclinico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\repository\\pedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\repository\\pedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dto\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|solutionrelative:clinicaapi.dto\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dto\\profissionaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|solutionrelative:clinicaapi.dto\\profissionaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dto\\subsistemasaudedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|solutionrelative:clinicaapi.dto\\subsistemasaudedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dto\\atoclinicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|solutionrelative:clinicaapi.dto\\atoclinicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dto\\pedidoatoclinicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B8102B2-0820-4976-B4F5-B2DF27A10FF3}|ClinicaAPI.DTO\\ClinicaAPI.DTO.csproj|solutionrelative:clinicaapi.dto\\pedidoatoclinicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.model\\profissional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|solutionrelative:clinicaapi.model\\profissional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.model\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5E023A-87EF-4B25-AFA1-C6B6A32FDB60}|ClinicaAPI.Model\\ClinicaAPI.Model.csproj|solutionrelative:clinicaapi.model\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\repository\\utilizadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\repository\\utilizadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|solutionrelative:clinicaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|solutionrelative:clinicaapi\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi\\controllers\\subsistemasaudecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|solutionrelative:clinicaapi\\controllers\\subsistemasaudecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.services\\profissionalservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|solutionrelative:clinicaapi.services\\profissionalservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.services\\subsistemasaudeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|solutionrelative:clinicaapi.services\\subsistemasaudeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\services\\ipedidoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\services\\ipedidoservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\repository\\ipedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\repository\\ipedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\repository\\subsistemasauderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\repository\\subsistemasauderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi\\controllers\\profissionalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|solutionrelative:clinicaapi\\controllers\\profissionalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\repository\\profissionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\repository\\profissionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\repository\\iprofissionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\repository\\iprofissionalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\helper\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\helper\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\services\\iprofissionalservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\services\\iprofissionalservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\repository\\isubsistemasauderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\repository\\isubsistemasauderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\services\\iutilizadorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\services\\iutilizadorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\services\\isubsistemasaudeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\services\\isubsistemasaudeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi\\controllers\\utilizadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E30473-F741-4088-8D67-AC28C0BDCD01}|ClinicaAPI\\ClinicaAPI.csproj|solutionrelative:clinicaapi\\controllers\\utilizadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.shared\\repository\\iutilizadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{731FEBF3-E46A-46D3-90BD-27B956EFDEE9}|ClinicaAPI.Shared\\ClinicaAPI.Shared.csproj|solutionrelative:clinicaapi.shared\\repository\\iutilizadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.services\\utilizadorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA705DA-F439-4FCF-87D2-5885EC86B62F}|ClinicaAPI.Services\\ClinicaAPI.Services.csproj|solutionrelative:clinicaapi.services\\utilizadorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Migrations\\20250522074200_second-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ClinicaAPI.DAL\\Migrations\\20250522074200_second-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\migrations\\20250522074247_second-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\migrations\\20250522074247_second-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|c:\\users\\gueiby silva\\desktop\\clinicaxpto\\clinicaapi\\clinicaapi.dal\\migrations\\20250522074833_first-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA82068D-44BB-4073-B233-2C169A2CF71A}|ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj|solutionrelative:clinicaapi.dal\\migrations\\20250522074833_first-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClinicaAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\ClinicaAPI.csproj",
+              "RelativeDocumentMoniker": "ClinicaAPI\\ClinicaAPI.csproj",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\ClinicaAPI.csproj",
+              "RelativeToolTip": "ClinicaAPI\\ClinicaAPI.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-24T17:44:30.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Utilizador.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\Utilizador.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Model\\Utilizador.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\Utilizador.cs",
+              "RelativeToolTip": "ClinicaAPI.Model\\Utilizador.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:49:30.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SubsistemaSaude.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\SubsistemaSaude.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Model\\SubsistemaSaude.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\SubsistemaSaude.cs",
+              "RelativeToolTip": "ClinicaAPI.Model\\SubsistemaSaude.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwBIAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:54:38.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Program.cs",
+              "RelativeToolTip": "ClinicaAPI\\Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T15:25:45.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AtoClinico.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\AtoClinico.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Model\\AtoClinico.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\AtoClinico.cs",
+              "RelativeToolTip": "ClinicaAPI.Model\\AtoClinico.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAqwBQAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:53:24.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PedidoServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\PedidoServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Services\\PedidoServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\PedidoServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Services\\PedidoServices.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAiwBIAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:47:06.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClinicaAPI.Services.csproj",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\ClinicaAPI.Services.csproj",
+              "RelativeDocumentMoniker": "ClinicaAPI.Services\\ClinicaAPI.Services.csproj",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\ClinicaAPI.Services.csproj*",
+              "RelativeToolTip": "ClinicaAPI.Services\\ClinicaAPI.Services.csproj*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-04T10:42:42.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClinicaAPI.DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj",
+              "RelativeToolTip": "ClinicaAPI.DAL\\ClinicaAPI.DAL.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-19T10:32:48.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PedidoAtoClinico.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\PedidoAtoClinico.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Model\\PedidoAtoClinico.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\PedidoAtoClinico.cs",
+              "RelativeToolTip": "ClinicaAPI.Model\\PedidoAtoClinico.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwBMAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:55:20.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UtilizadorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\UtilizadorDTO.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DTO\\UtilizadorDTO.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\UtilizadorDTO.cs",
+              "RelativeToolTip": "ClinicaAPI.DTO\\UtilizadorDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:57:08.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\Pedido.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Model\\Pedido.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\Pedido.cs",
+              "RelativeToolTip": "ClinicaAPI.Model\\Pedido.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAmwA4AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:51:09.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PedidoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\PedidoRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Repository\\PedidoRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\PedidoRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Repository\\PedidoRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:47:23.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PedidoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\PedidoDTO.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DTO\\PedidoDTO.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\PedidoDTO.cs",
+              "RelativeToolTip": "ClinicaAPI.DTO\\PedidoDTO.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAmwBQAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:57:52.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProfissionalDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\ProfissionalDTO.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DTO\\ProfissionalDTO.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\ProfissionalDTO.cs",
+              "RelativeToolTip": "ClinicaAPI.DTO\\ProfissionalDTO.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T14:00:20.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AtoClinicoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\AtoClinicoDTO.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DTO\\AtoClinicoDTO.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\AtoClinicoDTO.cs",
+              "RelativeToolTip": "ClinicaAPI.DTO\\AtoClinicoDTO.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAgwA8AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:59:30.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PedidoAtoClinicoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\PedidoAtoClinicoDTO.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DTO\\PedidoAtoClinicoDTO.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\PedidoAtoClinicoDTO.cs",
+              "RelativeToolTip": "ClinicaAPI.DTO\\PedidoAtoClinicoDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T14:03:29.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SubsistemaSaudeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\SubsistemaSaudeDTO.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DTO\\SubsistemaSaudeDTO.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DTO\\SubsistemaSaudeDTO.cs",
+              "RelativeToolTip": "ClinicaAPI.DTO\\SubsistemaSaudeDTO.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAgwA4AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T14:02:03.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Profissional.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\Profissional.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Model\\Profissional.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\Profissional.cs",
+              "RelativeToolTip": "ClinicaAPI.Model\\Profissional.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwBUAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T13:53:56.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ServiceResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\ServiceResponse.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Model\\ServiceResponse.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Model\\ServiceResponse.cs",
+              "RelativeToolTip": "ClinicaAPI.Model\\ServiceResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T20:19:40.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UtilizadorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\UtilizadorRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Repository\\UtilizadorRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\UtilizadorRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Repository\\UtilizadorRepository.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAQwEAAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T15:23:03.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\DataContext.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\DataContext.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\DataContext.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\DataContext.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAA3wBcAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T14:46:48.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicaAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\appsettings.json",
+              "RelativeToolTip": "ClinicaAPI\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-18T20:26:02.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SubsistemaSaudeServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\SubsistemaSaudeServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Services\\SubsistemaSaudeServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\SubsistemaSaudeServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Services\\SubsistemaSaudeServices.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAiwCAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T14:03:37.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SubsistemaSaudeController.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\SubsistemaSaudeController.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI\\Controllers\\SubsistemaSaudeController.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\SubsistemaSaudeController.cs",
+              "RelativeToolTip": "ClinicaAPI\\Controllers\\SubsistemaSaudeController.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAIBJwDwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T14:11:08.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "ClinicaAPI\\Controllers\\PedidoController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T08:33:35.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProfissionalServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\ProfissionalServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Services\\ProfissionalServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\ProfissionalServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Services\\ProfissionalServices.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwDUAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T21:11:32.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IPedidoServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\IPedidoServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Services\\IPedidoServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\IPedidoServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Services\\IPedidoServices.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwBMAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:46:40.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IPedidoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\IPedidoRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Repository\\IPedidoRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\IPedidoRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Repository\\IPedidoRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:46:18.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SubsistemaSaudeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\SubsistemaSaudeRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Repository\\SubsistemaSaudeRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\SubsistemaSaudeRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Repository\\SubsistemaSaudeRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T13:52:14.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProfissionalController.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\ProfissionalController.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI\\Controllers\\ProfissionalController.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\ProfissionalController.cs",
+              "RelativeToolTip": "ClinicaAPI\\Controllers\\ProfissionalController.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAIBJwCwAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T21:20:07.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProfissionalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\ProfissionalRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Repository\\ProfissionalRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Repository\\ProfissionalRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Repository\\ProfissionalRepository.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAAwBEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T21:09:36.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IProfissionalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\IProfissionalRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Repository\\IProfissionalRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\IProfissionalRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Repository\\IProfissionalRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T21:09:36.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MappingProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Helper\\MappingProfiles.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Helper\\MappingProfiles.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Helper\\MappingProfiles.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Helper\\MappingProfiles.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAIBJwBsAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T21:45:53.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IProfissionalServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\IProfissionalServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Services\\IProfissionalServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\IProfissionalServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Services\\IProfissionalServices.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T21:09:34.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ISubsistemaSaudeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\ISubsistemaSaudeRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Repository\\ISubsistemaSaudeRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\ISubsistemaSaudeRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Repository\\ISubsistemaSaudeRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T13:47:15.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IUtilizadorServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\IUtilizadorServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Services\\IUtilizadorServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\IUtilizadorServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Services\\IUtilizadorServices.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwA4AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T10:41:14.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ISubsistemaSaudeServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\ISubsistemaSaudeServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Services\\ISubsistemaSaudeServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Services\\ISubsistemaSaudeServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Services\\ISubsistemaSaudeServices.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwBEAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T13:50:55.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UtilizadorController.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\UtilizadorController.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI\\Controllers\\UtilizadorController.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI\\Controllers\\UtilizadorController.cs",
+              "RelativeToolTip": "ClinicaAPI\\Controllers\\UtilizadorController.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAAwCoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T21:58:08.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUtilizadorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\IUtilizadorRepository.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Shared\\Repository\\IUtilizadorRepository.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Shared\\Repository\\IUtilizadorRepository.cs",
+              "RelativeToolTip": "ClinicaAPI.Shared\\Repository\\IUtilizadorRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwAwAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T10:40:50.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UtilizadorServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\UtilizadorServices.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.Services\\UtilizadorServices.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.Services\\UtilizadorServices.cs",
+              "RelativeToolTip": "ClinicaAPI.Services\\UtilizadorServices.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAA2wEIAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T21:54:09.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250522074247_second-migration.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Migrations\\20250522074247_second-migration.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Migrations\\20250522074247_second-migration.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Migrations\\20250522074247_second-migration.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Migrations\\20250522074247_second-migration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T07:42:47.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250522074833_first-migration.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Migrations\\20250522074833_first-migration.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Migrations\\20250522074833_first-migration.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Migrations\\20250522074833_first-migration.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Migrations\\20250522074833_first-migration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T07:48:33.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20250522074200_second-migration.cs",
+              "DocumentMoniker": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Migrations\\20250522074200_second-migration.cs",
+              "RelativeDocumentMoniker": "ClinicaAPI.DAL\\Migrations\\20250522074200_second-migration.cs",
+              "ToolTip": "C:\\Users\\Gueiby SIlva\\Desktop\\ClinicaXPTO\\ClinicaAPI\\ClinicaAPI.DAL\\Migrations\\20250522074200_second-migration.cs",
+              "RelativeToolTip": "ClinicaAPI.DAL\\Migrations\\20250522074200_second-migration.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T07:42:00.595Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
